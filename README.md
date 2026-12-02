@@ -2,6 +2,6 @@
 
 ## 🌱 About me
 
-Hi, I'm Ngoc, a **Business Analytics** student who enjoys turning data into clear visuals and useful insights. 🍃
+A **Business Analytics** student who enjoys turning data into clear visuals and useful insights. 🍃
 
 ## 🫧 Tools I use
